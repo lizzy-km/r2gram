@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "User profile 1",
+      "imageUrl": "https://picsum.photos/seed/user1/150/150",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "user2",
+      "description": "User profile 2",
+      "imageUrl": "https://picsum.photos/seed/user2/150/150",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "post1",
+      "description": "Travel scenery",
+      "imageUrl": "https://picsum.photos/seed/post1/1080/1350",
+      "imageHint": "travel scenery"
+    },
+    {
+      "id": "post2",
+      "description": "Minimalist architecture",
+      "imageUrl": "https://picsum.photos/seed/post2/1080/1350",
+      "imageHint": "minimalist architecture"
+    },
+    {
+      "id": "post3",
+      "description": "Delicious food",
+      "imageUrl": "https://picsum.photos/seed/post3/1080/1350",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "story1",
+      "description": "Story content 1",
+      "imageUrl": "https://picsum.photos/seed/story1/1080/1920",
+      "imageHint": "vertical story"
+    }
+  ]
+}
